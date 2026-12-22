@@ -64,7 +64,7 @@
 ## 📁 Project Structure
 
 ```
-js-project-recipe-library/
+technigo-favorite-dessert/
 ├── index.html
 ├── js/                    # App logic
 ├── sass/
@@ -84,8 +84,8 @@ js-project-recipe-library/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/KausarShangareeva/js-project-recipe-library.git
-cd js-project-recipe-library
+git clone https://github.com/KausarShangareeva/technigo-favorite-dessert.git
+cd technigo-favorite-dessert
 ```
 
 **2. Open it**
